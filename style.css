@@ -1,0 +1,27 @@
+:root{--blue:#2457a6;--dark:#183d78;--pale:#eaf1fb;--text:#263238;--muted:#687386;--white:#fff}
+*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
+body{font-family:Arial,sans-serif;color:var(--text);background:#f7f9fc;line-height:1.6}
+.skip{position:absolute;left:-10000px;top:1rem;background:white;padding:.7rem}.skip:focus{left:1rem}
+header{background:white;padding:1rem 6%;display:flex;justify-content:space-between;align-items:center;gap:1rem}
+.logo{color:var(--blue);font-size:1.5rem;font-weight:bold;text-decoration:none}
+nav{display:flex;gap:1.4rem;flex-wrap:wrap}nav a{color:var(--text);text-decoration:none}nav a:hover,footer a:hover{color:var(--blue)}
+.hero{min-height:25rem;padding:4rem 8%;display:flex;align-items:center;color:white;background:linear-gradient(#142e5c88,#142e5c88),url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1600&q=80') center/cover;animation:appear 1s ease}
+.hero div{max-width:42rem}.hero h1{font-size:clamp(2.2rem,5vw,3.6rem);line-height:1.15;margin:.7rem 0}.hero p{margin-bottom:1rem}
+.button{display:inline-block;background:var(--blue);color:white;border:0;border-radius:.35rem;padding:.8rem 1.4rem;text-decoration:none;cursor:pointer;transition:all .25s ease}.button:hover{background:var(--dark);transform:translateY(-2px)}
+.search{width:88%;margin:-1.5rem auto 0;position:relative;background:white;padding:1.2rem;border-radius:.6rem;box-shadow:0 3px 15px #0002}
+.search form{display:grid;grid-template-columns:2fr 1fr 1fr auto;gap:.8rem;align-items:end}
+label{display:flex;flex-direction:column;gap:.35rem;font-size:.9rem;font-weight:bold}
+input,select,textarea{width:100%;padding:.75rem;border:1px solid #d5dce7;border-radius:.3rem;font:inherit;background:white}
+.search button{padding:.8rem 1.4rem;background:var(--blue);color:white;border:0;border-radius:.3rem;cursor:pointer}
+.section{padding:4rem 7%}.heading{text-align:center;margin-bottom:2rem}.heading>p:first-child{color:var(--blue);font-size:.8rem;font-weight:bold;letter-spacing:.1rem}.heading h2{font-size:2rem;margin:.3rem 0}.heading span{color:var(--muted)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.card,.person,.reason{background:white;border-radius:.6rem;overflow:hidden;box-shadow:0 2px 12px #1e325014;transition:all .25s ease}.card:hover,.person:hover,.reason:hover{transform:translateY(-5px);box-shadow:0 7px 18px #1e325022}
+.card img{width:100%;height:13rem;object-fit:cover;display:block}.inside{padding:1.2rem}.inside b,.inside a{color:var(--blue)}.inside h3{margin:.3rem 0}.inside p,.person p,.reason p{font-size:.9rem;color:var(--muted)}.inside a{display:inline-block;margin-top:.7rem;text-decoration:none;font-weight:bold}
+.pale{background:var(--pale)}.person,.reason{text-align:center;padding:1.5rem}.avatar{width:3.5rem;height:3.5rem;border-radius:50%;margin:0 auto .8rem;background:#dce8ff;color:var(--blue);display:grid;place-items:center;font-weight:bold}
+.stats{background:var(--blue);color:white;padding:2rem 7%;display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center}.stats div{display:flex;flex-direction:column}.stats b{font-size:2rem}
+.contact{max-width:35rem;margin:auto;background:white;padding:1.5rem;border-radius:.6rem;display:flex;flex-direction:column;gap:.7rem;box-shadow:0 2px 12px #1e325014}.contact small{text-align:center;color:var(--muted)}
+footer{background:#172b4d;color:white;text-align:center;padding:2rem 1rem}footer a{color:white;text-decoration:none}footer p{margin:.5rem}
+@keyframes appear{from{opacity:0;transform:translateY(1rem)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:1024px){.search form{grid-template-columns:repeat(2,1fr)}.cards{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:768px){header{flex-direction:column}.cards,.stats{grid-template-columns:1fr}.hero{text-align:center;justify-content:center}.search{margin:1rem auto;width:92%}}
+@media(max-width:480px){nav{justify-content:center;gap:.7rem}nav a{font-size:.85rem}.section{padding:2.5rem 1rem}.search form{grid-template-columns:1fr}.heading h2{font-size:1.6rem}}
